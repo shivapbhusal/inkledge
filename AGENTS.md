@@ -23,7 +23,7 @@ After any change, `pnpm check && pnpm build` must pass.
 | Site name, URL, description, social, nav | `src/config.ts`                                             | No site-specific values are hardcoded anywhere else                                                                                     |
 | Color palette                            | `@theme` block in `src/styles/global.css`                   | Tailwind v4 CSS variables. There is no `tailwind.config.*`                                                                              |
 | Fonts                                    | `@theme` in `src/styles/global.css` + `src/assets/fonts/`   | Self-hosted. Never link external font services                                                                                          |
-| Logo, favicon                            | `src/assets/logo.svg`, `public/favicon.svg`                 |                                                                                                                                         |
+| Favicon                                  | `public/favicon.svg`                                        |                                                                                                                                         |
 | Default OG image                         | `src/assets/og-default.png`                                 | 1200×630. Imported by `site.defaultOgImage` in `config.ts`                                                                              |
 | Home page / blog index                  | `src/pages/index.astro`                                     | Renders the post list at the site root                                                                                                   |
 | Add a section                            | `src/components/sections/<Name>.astro`                      | Props only, no data fetching                                                                                                            |
@@ -69,7 +69,6 @@ Human-readable version: `docs/content.md`.
 
 - Section components work from props only. The page passes the data.
 - Use `@theme` variables (`--color-primary`, etc.) for color. No arbitrary hex values in classes.
-- Dark mode uses the `dark:` variant, driven by the `html.dark` class.
 - Mobile first. Anything that breaks at 360px is a bug.
 - Section labels use the `section-label` utility (serif italic), placed in a `hang` grid so the label sits in the left margin. Don't use small uppercase text with wide letter-spacing.
 - Rules, not boxes: separate content with `border-t`/`border-y`. Controls use `rounded-xs`. No pill buttons, `rounded-2xl` cards, gradients, glass, or heavy shadows.

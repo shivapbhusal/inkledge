@@ -57,4 +57,4 @@ For the `www` subdomain, create a `CNAME` DNS record for `www` pointing to `shiv
 
 ## CI
 
-`.github/workflows/ci.yml` runs on every push to `main` and on pull requests: install, `pnpm check`, `pnpm lint`, `pnpm build`, a Lighthouse run, and an internal link check against `dist`. Use it as a reference for what a deploy pipeline should verify before shipping.
+`.github/workflows/deploy-pages.yml` builds the site and publishes `dist/` to GitHub Pages when changes are pushed to `main`. It does not run separate lint, check, or Lighthouse jobs.

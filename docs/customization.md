@@ -15,9 +15,8 @@ Everything site-specific lives in `src/config.ts`, `src/styles/global.css`, and 
 
 ## Footer credit
 
-The footer carries one line crediting the theme: `InkLedge theme by ondelva`, linking to the
-theme page on ondelva.com. It is a plain link in `src/components/common/Footer.astro` — delete it if you would rather not have it.
-Keeping it is how other people find the theme.
+The footer has a small `Theme Credit` link to `https://www.inkledge.com`. Edit or remove it in
+`src/components/common/Footer.astro`.
 
 ## Navigation and social links
 
@@ -25,24 +24,22 @@ Keeping it is how other people find the theme.
 
 - `nav.header` — top bar links (`label`, `href`). Keep it short; four links fit a phone.
 - `nav.footer` — array of groups, each with a `title` and a `links` array.
-- `nav.social` — icon links (`label`, `href`, `icon`; icon names are `lucide:*` via astro-icon). Your own SVG icons go in `src/icons/`; `src/icons/logo.svg` is referenced as `logo`.
+- `nav.social` — icon links (`label`, `href`, `icon`; icon names are `lucide:*` via astro-icon). Your own SVG icons go in `src/icons/`.
 
 ## Color tokens
 
 `src/styles/global.css`, inside the `@theme` block:
 
 - `--color-background`, `--color-foreground`, `--color-muted`, `--color-border`, `--color-primary`.
-- Dark mode values are set in the adjacent `.dark` block (same variable names).
-- Use hex values only. After changing a color, re-check text contrast against the background (WCAG AA, 4.5:1) in light and dark. The comment above the tokens lists the current ratios. Preview tokens in dev at `/styleguide` (not built into production).
+- Use hex values only. After changing a color, re-check text contrast against the background (WCAG AA, 4.5:1). The comment above the tokens lists the current ratios. Preview tokens in dev at `/styleguide` (not built into production).
 - Only use these `@theme` tokens in components; do not put arbitrary hex values in classes.
 
 ## Self-hosted fonts
 
 Font files live in `src/assets/fonts/` (woff2, self-hosted, licensed under the OFL files alongside them) and are declared with `@font-face` at the top of `src/styles/global.css`. Do not add external font CDN links (e.g. Google Fonts `<link>` tags); add a self-hosted file instead.
 
-## Logo and favicon
+## Favicon
 
-- Logo: `src/assets/logo.svg`.
 - Favicon: `public/favicon.svg` (favicon is one of the few files allowed directly under `public/`).
 
 ## Default OG image
@@ -108,10 +105,6 @@ Notes:
 ## UI strings
 
 `src/i18n/<locale>.ts` (the theme ships `en.ts`, `ko.ts`, and `hu.ts`). `site.locale` picks which file is used. To add a language, copy `en.ts` to `src/i18n/<locale>.ts` and translate it; it is picked up automatically. Do not hardcode user-facing strings inside components; add a key here and read it with `useT(Astro.currentLocale)`.
-
-## Dark mode
-
-`src/config.ts`, `features.darkMode` (`true`/`false`). Dark styling uses the `dark:` Tailwind variant, toggled by a `dark` class on `<html>`.
 
 ## Forms
 

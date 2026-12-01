@@ -33,7 +33,7 @@ tags: [reading]
 ## MDX features
 
 - Footnotes, tables, and task lists (GFM) are supported out of the box.
-- Code blocks are highlighted with Shiki in light and dark themes.
+- Code blocks are highlighted with Shiki in the light theme.
 - Math in LaTeX: `$…$` inline, `$$…$$` on its own lines. It renders to HTML with KaTeX at build
   time, and only pages with math load the KaTeX stylesheet. Two dollar signs in one paragraph
   (`$20 and $30`) read as a formula between them; write `\$` for a literal dollar sign.

@@ -12,7 +12,7 @@ What's new: [release notes](https://github.com/shivapbhusal/inkledge/releases) Â
 
 - Astro 7 + Tailwind CSS v4, zero client-side JS by default
 - Blog with tags, pagination, RSS, sitemap, JSON-LD
-- Dark mode, responsive from 360px, Lighthouse 95+
+- Responsive from 360px, Lighthouse 95+
 - Type-safe content collections (MDX)
 - `AGENTS.md` included â€” works out of the box with Claude Code / Cursor
 
