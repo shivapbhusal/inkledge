@@ -36,8 +36,8 @@ export default defineConfig({
       mdastPlugins: [math],
       hastPlugins: [taskListLabels, tableScroll],
     }),
-    // Emit light and dark themes as CSS variables. Colors are applied at the end of global.css
-    shikiConfig: { themes: { light: 'github-light', dark: 'github-dark' }, defaultColor: false },
+    // Emit the light theme as CSS variables. Colors are applied at the end of global.css
+    shikiConfig: { themes: { light: 'github-light' }, defaultColor: false },
   },
   integrations: [
     mdx(),

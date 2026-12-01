@@ -7,7 +7,7 @@ import DemoBar from '../components/common/DemoBar.astro';
 import Footer from '../components/common/Footer.astro';
 import Header from '../components/common/Header.astro';
 import SEO from '../components/common/SEO.astro';
-import { features, site } from '../config';
+import { site } from '../config';
 import { useT } from '../i18n/t';
 
 const t = useT(Astro.currentLocale);
@@ -27,15 +27,6 @@ type Props = ComponentProps<typeof SEO>;
     <SEO {...Astro.props} />
     <slot name="head" />
     <Analytics />
-    {features.darkMode && <script is:inline>
-      (() => {
-        let saved = null;
-        try {
-          saved = localStorage.getItem('theme');
-        } catch {}
-        document.documentElement.classList.toggle('dark', saved === 'dark');
-      })();
-    </script>}
   </head>
   <body class="bg-background text-foreground flex min-h-screen flex-col">
     <a

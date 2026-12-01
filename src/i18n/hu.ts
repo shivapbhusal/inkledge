@@ -1,7 +1,6 @@
 import type en from './en';
 
 export default {
-  themeToggle: 'Sötét mód be- és kikapcsolása',
   skipToContent: 'Ugrás a tartalomra',
   home: 'Kezdőlap',
   mainNav: 'Főmenü',

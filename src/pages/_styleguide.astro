@@ -1,7 +1,6 @@
 ---
 // Dev-only token preview. astro.config.mjs mounts it at /styleguide during `astro dev` only (the _ prefix keeps it out of builds).
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ThemeToggle from '../components/common/ThemeToggle.astro';
 
 const colors = ['background', 'foreground', 'muted', 'border', 'primary'];
 const sizes = [
@@ -19,11 +18,10 @@ const sizes = [
 
 <BaseLayout title="Styleguide" noindex>
   <div class="max-w-prose mx-auto space-y-16 px-4 py-12">
-    <header class="flex items-center justify-between">
+    <header>
       <h1 class="text-4xl font-medium">
         Styleguide <span class="text-primary">¶</span>
       </h1>
-      <ThemeToggle />
     </header>
 
     <section class="space-y-4">

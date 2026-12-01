@@ -1,7 +1,6 @@
 ---
-import { features, nav, site } from '../../config';
+import { nav, site } from '../../config';
 import { useT } from '../../i18n/t';
-import ThemeToggle from './ThemeToggle.astro';
 
 const t = useT(Astro.currentLocale);
 
@@ -32,6 +31,5 @@ const isCurrent = (href: string) => {
         ))}
       </ul>
     </nav>
-    {features.darkMode && <ThemeToggle />}
   </div>
 </header>

@@ -35,10 +35,6 @@ export const blog = {
   dropCap: true, // Drop the first letter of a post two lines, in the accent color
 };
 
-export const features = {
-  darkMode: true,
-};
-
 // Forms post to static-friendly services. With an empty value the form still renders but won't submit.
 export const forms = {
   web3formsKey: '', // /contact — access key from https://web3forms.com

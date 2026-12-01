@@ -1,7 +1,6 @@
 import type en from './en';
 
 export default {
-  themeToggle: '다크 모드 전환',
   skipToContent: '본문으로 건너뛰기',
   home: '홈',
   mainNav: '주 메뉴',

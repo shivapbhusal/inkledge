@@ -1,5 +1,4 @@
 export default {
-  themeToggle: 'Toggle dark mode',
   skipToContent: 'Skip to content',
   home: 'Home',
   mainNav: 'Main',
