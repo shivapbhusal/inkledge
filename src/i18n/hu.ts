@@ -22,9 +22,6 @@ export default {
   pageOf: '{n}. oldal ({total} oldalból)',
   emailLabel: 'E-mail-cím',
   subscribe: 'Feliratkozás',
-  nameLabel: 'Név',
-  messageLabel: 'Üzenet',
-  send: 'Üzenet küldése',
   formNotConfigured: 'Ez az űrlap még nincs bekötve.',
   tagDescription: 'Minden „{tag}” címkéjű bejegyzés.',
 } satisfies typeof en;

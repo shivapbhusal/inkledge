@@ -110,7 +110,6 @@ Notes:
 
 `src/config.ts`, `forms` object:
 
-- `forms.web3formsKey` — access key from [web3forms.com](https://web3forms.com), used by `/contact`.
 - `forms.newsletter.action` — your newsletter service's subscribe URL. The form posts a single `email` field to it and opens the result in a new tab.
 - Until these are filled in, the forms render but do not submit.
 

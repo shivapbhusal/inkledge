@@ -35,7 +35,7 @@ After any change, `pnpm check && pnpm build` must pass.
 | New page                                 | `src/pages/<name>.astro` using `PageLayout`                 |                                                                                                                                         |
 | UI strings (buttons, labels)             | `src/i18n/<locale>.ts`                                      | Never write UI strings inside components                                                                                                |
 | Change the UI language                   | `site.locale` in `config.ts`                                | Strings in `src/i18n/<locale>.ts` (`en`, `ko`, `hu`); a new file is picked up automatically. Components use `useT(Astro.currentLocale)` |
-| Newsletter, contact form                 | `forms` in `config.ts`                                      | Newsletter: `forms.newsletter.action`. Contact: Web3Forms key                                                                           |
+| Newsletter                               | `forms` in `config.ts`                                      | Newsletter: `forms.newsletter.action`                                                                                                   |
 | Analytics                                | `analytics` in `config.ts`                                  | Rendered by `src/components/common/Analytics.astro`                                                                                     |
 
 ## Don't

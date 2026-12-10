@@ -16,7 +16,6 @@ export const nav = {
     { label: 'Recognition', href: '/recognition' },
     { label: 'About', href: '/about' },
     { label: 'Appearances', href: '/appearances' },
-    { label: 'Contact', href: '/contact' },
   ],
   social: [
     { label: 'GitHub', href: 'https://github.com/shivapbhusal', icon: 'lucide:github' },
@@ -37,7 +36,6 @@ export const blog = {
 
 // Forms post to static-friendly services. With an empty value the form still renders but won't submit.
 export const forms = {
-  web3formsKey: '', // /contact — access key from https://web3forms.com
   newsletter: {
     action: '', // subscribe URL that accepts a single `email` field
   },
