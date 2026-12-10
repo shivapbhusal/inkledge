@@ -145,6 +145,6 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 - Rubricated drop cap on posts (`blog.dropCap`), serif italic section labels in a hanging left column.
 - Blog with tags, pagination, RSS, sitemap, and JSON-LD.
 - Home sections: Hero, Recent posts, Features, Newsletter, CTA.
-- Pages: About, Contact (Web3Forms), Privacy, Terms, 404.
+- Pages: About, Privacy, Terms, 404.
 - Dark mode, self-hosted fonts (Newsreader, Inter, JetBrains Mono), UI strings in English and Korean.
 - User docs: `docs/customization.md`, `docs/content.md`, `docs/deploy.md`, and `AGENTS.md`.

@@ -22,9 +22,6 @@ export default {
   pageOf: '{total}쪽 중 {n}쪽',
   emailLabel: '이메일 주소',
   subscribe: '구독',
-  nameLabel: '이름',
-  messageLabel: '메시지',
-  send: '보내기',
   formNotConfigured: '아직 연결되지 않은 폼입니다.',
   tagDescription: '“{tag}” 태그가 붙은 글.',
 } satisfies typeof en;

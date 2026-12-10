@@ -20,9 +20,6 @@ export default {
   pageOf: 'Page {n} of {total}',
   emailLabel: 'Email address',
   subscribe: 'Subscribe',
-  nameLabel: 'Name',
-  messageLabel: 'Message',
-  send: 'Send message',
   formNotConfigured: 'This form is not connected yet.',
   tagDescription: 'Every post tagged “{tag}”.',
 };
