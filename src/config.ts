@@ -2,7 +2,7 @@
 import defaultOgImage from './assets/og-default.png';
 
 export const site = {
-  name: 'InkLedge',
+  name: "Shiva's Notebook",
   description: 'A minimal, typography-first Astro theme.',
   url: 'https://www.inkledge.com',
   locale: 'en', // 'en' | 'ko' | 'hu' — UI strings come from src/i18n/<locale>.ts
@@ -24,7 +24,7 @@ export const nav = {
 } as const;
 
 export const seo = {
-  titleTemplate: '%s · InkLedge',
+  titleTemplate: "%s · Shiva's Notebook",
   twitterHandle: '',
   jsonLd: { type: 'Person' as 'Person' | 'Organization', name: site.author },
 };
