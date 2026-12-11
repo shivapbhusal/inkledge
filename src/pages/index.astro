@@ -1,20 +1,47 @@
 ---
 // The home page is the blog index.
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PostList from '../components/blog/PostList.astro';
 import { useT } from '../i18n/t';
-import { getPosts } from '../utils/posts';
+import { getPosts, postHref } from '../utils/posts';
 
 const t = useT(Astro.currentLocale);
 
 const posts = await getPosts();
+const sections = [
+  {
+    id: 'musings',
+    title: 'Musings',
+    posts: posts.filter((post) => post.data.category === 'Musings'),
+  },
+  {
+    id: 'book-reviews',
+    title: 'Book Reviews',
+    posts: posts.filter((post) => post.data.category === 'Book Reviews'),
+  },
+];
 ---
 
 <BaseLayout title="Blog" description={t.blogDescription}>
   <div class="mx-auto max-w-reading px-4 py-12 sm:py-16">
     <h1 class="text-[2.1rem] font-light tracking-tight">Blog</h1>
-    <div class="mt-8">
-      <PostList posts={posts} />
+    <div class="mt-10">
+      {sections.map(({ id, title, posts: sectionPosts }) => (
+        <section class="hang border-border border-t py-8" aria-labelledby={id}>
+          <h2 id={id} class="section-label">{title}</h2>
+          <ul class="space-y-2">
+            {sectionPosts.map((post) => (
+              <li>
+                <a
+                  href={postHref(post)}
+                  class="text-primary hover:text-foreground text-xl no-underline"
+                >
+                  {post.data.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
     </div>
   </div>
 </BaseLayout>

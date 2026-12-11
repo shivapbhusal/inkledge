@@ -14,6 +14,7 @@ Fields:
 - `description` (string, required, max 160 characters)
 - `pubDate` (date, required)
 - `updatedDate` (date, optional)
+- `category` (string, optional) — groups posts in sections on the home page
 - `heroImage` (image, optional) — relative path from the post to a file in `src/assets/`, e.g. `../../assets/cover.jpg`
 - `heroAlt` (string, required if `heroImage` is set)
 - `tags` (string array, default `[]`)
@@ -26,6 +27,7 @@ Example:
 title: On the pleasure of slow reading
 description: A short case for reading fewer books, more carefully.
 pubDate: 2026-03-02
+category: Book Reviews
 tags: [reading]
 ---
 ```

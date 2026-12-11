@@ -57,6 +57,7 @@ blog:
   description: string     # required, max 160 chars
   pubDate: date           # required
   updatedDate?: date
+  category?: string       # optional home page section
   heroImage?: image       # path relative to the post, under src/assets
   heroAlt?: string        # required when heroImage is set
   tags: string[]          # default []
