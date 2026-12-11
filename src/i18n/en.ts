@@ -13,7 +13,7 @@ export default {
   taggedWith: 'Tagged',
   tags: 'Tags',
   updated: 'Updated',
-  backToBlog: 'Back to publications',
+  backToBlog: 'Back to Blog',
   pagination: 'Pagination',
   newer: 'Newer',
   older: 'Older',
