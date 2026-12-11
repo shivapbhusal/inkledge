@@ -10,9 +10,9 @@ const t = useT(Astro.currentLocale);
 const posts = await getPosts();
 ---
 
-<BaseLayout title="Notebook" description={t.blogDescription}>
+<BaseLayout title="Blog" description={t.blogDescription}>
   <div class="mx-auto max-w-reading px-4 py-12 sm:py-16">
-    <h1 class="text-[2.1rem] font-light tracking-tight">Notebook</h1>
+    <h1 class="text-[2.1rem] font-light tracking-tight">Blog</h1>
     <div class="mt-8">
       <PostList posts={posts} />
     </div>

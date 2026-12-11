@@ -50,7 +50,7 @@ This is the MIT-licensed edition. It includes the following:
 
 |                | Free                                            | Pro                                                                                           |
 | -------------- | ----------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| Pages          | Home, About, Blog, Privacy, Terms, 404          | + Pricing, Features, Team, Newsletter, Changelog, Docs, Work, Cookies, Accessibility          |
+| Pages          | Home, Links, Blog, Privacy, Terms, 404          | + Pricing, Features, Team, Newsletter, Changelog, Docs, Work, Cookies, Accessibility          |
 | Home sections  | 5                                               | 20                                                                                            |
 | Blog           | Tags, pagination, RSS                           | + Authors, series, table of contents, reading time, related posts, callouts, copy-code button |
 | SEO            | Meta, Open Graph, sitemap, JSON-LD              | + Generated Open Graph image per post                                                         |
