@@ -15,7 +15,7 @@ export const nav = {
     { label: 'Publications', href: '/publications' },
     { label: 'Recognition', href: '/recognition' },
     { label: 'Appearances', href: '/appearances' },
-    { label: 'Links', href: '/links' },
+    { label: 'About', href: '/about' },
   ],
   social: [
     { label: 'GitHub', href: 'https://github.com/shivapbhusal', icon: 'lucide:github' },
