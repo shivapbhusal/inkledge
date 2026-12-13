@@ -14,9 +14,9 @@ const sections = [
     posts: posts.filter((post) => post.data.category === 'Musings'),
   },
   {
-    id: 'book-reviews',
-    title: 'Book Reviews',
-    posts: posts.filter((post) => post.data.category === 'Book Reviews'),
+    id: 'fiction',
+    title: 'Fiction',
+    posts: [],
   },
 ];
 ---
@@ -29,6 +29,40 @@ const sections = [
         <section class="hang border-border border-t py-8" aria-labelledby={id}>
           <h2 id={id} class="section-label">{title}</h2>
           <ul class="space-y-2">
+            {id === 'fiction' && (
+              <>
+                <li>
+                  <a
+                    href="https://kathmandupost.com/fiction-park/2023/03/26/the-red-cap"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-primary hover:text-foreground text-xl no-underline"
+                  >
+                    The Red Cap, Kathmandu Post, March 2023
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://kathmandupost.com/fiction-park/2018/12/02/snow-20181202073209"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-primary hover:text-foreground text-xl no-underline"
+                  >
+                    Snow, Kathmandu Post, December 2018
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://kathmandupost.com/fiction-park/2016/12/25/end-is-just-a-beginning"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-primary hover:text-foreground text-xl no-underline"
+                  >
+                    End is just a beginning, Kathmandu Post, December 2016
+                  </a>
+                </li>
+              </>
+            )}
             {sectionPosts.map((post) => (
               <li>
                 <a
