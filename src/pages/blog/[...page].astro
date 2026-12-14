@@ -19,8 +19,7 @@ const title = page.currentPage > 1 ? `${t.blog} (${page.currentPage})` : t.blog;
 
 <BaseLayout title={title} description={t.blogDescription}>
   <div class="mx-auto max-w-reading px-4 py-12 sm:py-16">
-    <h1 class="text-5xl font-light tracking-tight">{t.blog}</h1>
-    <p class="text-muted mt-4 text-xl">{t.blogDescription}</p>
+    <h1 class="text-[2.4rem] text-muted font-light tracking-tight">{t.blog}</h1>
     <div class="mt-12">
       <PostList posts={page.data} />
     </div>
